@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.work/
+/words.json
+/plan.json
+/*.mp4
+/*.mov
+/*_preview.jpg
